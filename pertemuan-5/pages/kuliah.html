@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KULIAHHH</title>
+    <meta name="description" content="kuliah-pages" />
+    <meta
+      name="keywords"
+      content="html, tugas pertemuan 5, pemrograman web 1"
+    />
+
+    <!-- favicon -->
+    <link rel="icon" type="image/png" href="" />
+  </head>
+
+  <body bgcolor="#DDDDDD">
+    <!-- judul -->
+    <font face="arial">
+      <h1 align="center">COLLEGE</h1>
+    </font>
+    <hr size="4" color="green" />
+    <br />
+
+    <!-- navbar -->
+    <nav align="center">
+      <font size="5" face="arial">
+        <a href="../index.html"><b>Home</b></a> |
+        <a href="./f1.html"><b>Formula 1</b></a> |
+        <a href="./profile.html"><b>Profile</b></a>
+      </font>
+    </nav>
+    <br />
+    <hr size="4" color="green" />
+    <br />
+
+    <div align="center">
+      <img
+        src="../assets/img/jadwal.jpeg"
+        alt="foto-jadwal"
+        title="jadwal-semester-5"
+      />
+    </div>
+    <br />
+
+    <div class="kuliah">
+      <img src="../assets/img/p1.jpeg" alt="foto-kuliah" title="Kuliah" />
+      <img src="../assets/img/p2.jpeg" alt="foto-kuliah" title="Kuliah" />
+      <img src="../assets/img/p3.jpeg" alt="foto-kuliah" title="Kuliah" />
+      <img src="../assets/img/p4.jpeg" alt="foto-kuliah" title="Kuliah" />
+    </div>
+
+    <style>
+      .kuliah {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 2 foto per baris */
+        gap: 15px;
+        padding: 20px;
+        max-width: 1500px; /* biar ga terlalu lebar */
+        margin: 0 auto;
+      }
+
+      .kuliah img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease;
+      }
+
+      .kuliah img:hover {
+        transform: scale(1.05);
+      }
+    </style>
+
+    <hr size="4" color="green" />
+
+    <footer>
+      <small>Admin Web: Fikri Fadli | &copy; 2025</small>
+    </footer>
+  </body>
+</html>

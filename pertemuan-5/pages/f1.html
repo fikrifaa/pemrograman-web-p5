@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formula 1</title>
+    <meta name="description" content="f1-pages" />
+    <meta
+      name="keywords"
+      content="html, tugas pertemuan 5, pemrograman web 1"
+    />
+
+    <!-- favicon -->
+    <link rel="icon" type="image/png" href="" />
+  </head>
+
+  <body bgcolor="#DDDDDD">
+    <!-- judul -->
+    <font face="arial">
+      <h1 align="center">FORMULA 1</h1>
+    </font>
+    <hr size="4" color="orange" />
+    <br />
+
+    <!-- navbar -->
+    <nav align="center">
+      <font size="5" face="arial">
+        <a href="../index.html"><b>Home</b></a> |
+        <a href="./kuliah.html"><b>Kuliah</b></a> |
+        <a href="./profile.html"><b>Profile</b></a>
+      </font>
+    </nav>
+    <br />
+    <hr size="4" color="orange" />
+
+    <div align="center">
+      <h2>Gallery Foto F1</h2>
+    </div>
+
+    <div class="gallery">
+      <img src="../assets/img/mclaren.jpg" alt="" title="McLaren" />
+      <img src="../assets/img/6.jpg" alt="" title="McLaren" />
+      <img src="../assets/img/2.jpg" alt="" title="McLaren" />
+      <img src="../assets/img/3.png" alt="" title="McLaren" />
+      <img src="../assets/img/4.JPG" alt="" title="McLaren" />
+      <img src="../assets/img/5.jpg" alt="" title="McLaren" />
+    </div>
+
+    <style>
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 2 foto per baris */
+        gap: 15px;
+        padding: 20px;
+        max-width: 1500px; /* biar ga terlalu lebar */
+        margin: 0 auto;
+      }
+
+      .gallery img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.05);
+      }
+    </style>
+
+    <hr size="4" color="orange" />
+
+    <footer>
+      <small>Admin Web: Fikri Fadli | &copy; 2025</small>
+    </footer>
+  </body>
+</html>
